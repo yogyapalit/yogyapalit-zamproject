@@ -1,7 +1,7 @@
 {
   "cvLanguage": "en",
   "meta": {
-    "pageTitle": "Lorem Musterfrau — CV"
+    "pageTitle": "Yogya Palit — CV"
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
@@ -14,13 +14,13 @@
     "generalInformation": "General Information"
   },
   "person": {
-    "firstName": "test",
-    "lastName": "Musterfrau",
-    "jobTitle": "Junior Web Developer",
-    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
-    "email": "lorem.musterfrau@email.com",
+    "firstName": "Yogya",
+    "lastName": "Palit",
+    "jobTitle": "Junior Credit Manager",
+    "quote": "Turning complex credit and financial data into actionable risk descions",
+    "email": "yogya.palit@gmail.com",
     "phone": "+43 664 1234567",
-    "address": "Lorem ipsum 12, 8010 Graz"
+    "address": " 8020 Graz"
   },
   "photo": {
     "src": "/images/me.png",
@@ -54,44 +54,59 @@
   ],
   "experience": [
     {
-      "role": "Intern Web Developer",
-      "company": "Beispiel GmbH",
-      "start": "2024-03",
-      "end": "2024-08",
-      "description": "Built landing pages with HTML and CSS, and fixed small UI bugs."
+      "role": "Credit Operation Risk Manager",
+      "company": "Minions Vneture Pvt Ltd",
+      "start": "2024-04",
+      "end": "2026-06",
+      "description": "Managed the credit portfolio of the company and post sanction account maintenance and new process developments or process optimisations."
     },
     {
-      "role": "Retail Associate",
-      "company": "Shop AG",
-      "start": "2022-01",
-      "end": "2024-02",
-      "description": "Customer service and day-to-day team coordination."
+      "role": "Deputy Manager credit and Operations",
+      "company": "State Bank of India",
+      "start": "2011-03",
+      "end": "2017-03",
+      "description": " Credit Portfolio maintennece and Customer service and day-to-day team coordination."
+    },
+    {
+    "role": "Investor account analyst",
+    "company": "Altisource Financial Pvt Ltd",
+    "start": "2010-07",
+    "end": "2011-02",
+    "description": " Credit Portfolio maintainece and Investor Account Reconciliation."
     }
   ],
   "education": [
     {
-      "degree": "Web Development Course",
-      "school": "Digitalhilfe Academy",
-      "start": "2025-01",
-      "end": "2025-06",
-      "description": "HTML, CSS, JavaScript, and building a personal CV site."
+      "degree": "Masters in Business Administration- Finance and Marketing",
+      "school": "Bangalore University",
+      "start": "2008-09",
+      "end": "2010-06",
+      "description": "Finance and Accounting "
+    },
+    {
+      "degree": "Financial Risk Managment ",
+      "school": "GARP-Global Associates for Risk Professionals",
+      "start": "2016",
+      "end": "2017",
+      "description": "Finance and Accounting "
     }
   ],
-  "skills": ["HTML", "CSS", "JavaScript", "Lorem ipsum"],
+  "skills": ["Credit Assemment and Appraisal", "Payment Processing", "Reconcilation", "R","SQL","MS office"],
   "softSkills": ["Teamwork", "Communication", "Problem solving", "Lorem ipsum"],
   "languages": [
     { "name": "German", "level": "Native" },
-    { "name": "English", "level": "B2" }
+    { "name": "English", "level": "B2" },
+    { "name": "Hindi", "level": "B2" }
   ],
   "generalInformation": [
-    { "label": "Nationality", "value": "Lorem ipsum" },
-    { "label": "Birthdate", "value": "1995-06-15" },
+    { "label": "Nationality", "value": "India" },
+    { "label": "Birthdate", "value": "1986-03-10" },
     { "label": "Driving license", "value": "Class B" },
-    { "label": "Status", "value": "Lorem ipsum" }
+    { "label": "Status", "value": "Hold a RWR+ card" }
   ],
   "cvDownload": {
     "heading": "Download my CV",
-    "buttonLabel": "Open PDF",
+    "buttonLabel": "Download the CV in PDF",
     "file": "/cv-pdf/cv.pdf"
   },
   "footer": {

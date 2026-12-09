@@ -14,7 +14,7 @@
     "generalInformation": "General Information"
   },
   "person": {
-    "firstName": "Lorem",
+    "firstName": "test",
     "lastName": "Musterfrau",
     "jobTitle": "Junior Web Developer",
     "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",

@@ -50,6 +50,11 @@
       "label": "Key facts",
       "href": "#key-facts",
       "confetti": { "emojis": ["💡", "⚡️", "🗝️"], "confettiNumber": 60 }
+    },
+    {
+      "label": "Download the CV in PDF",
+      "href": "#cv-download",
+      "confetti": { "emojis": ["💡", "⚡️", "🗝️"], "confettiNumber": 60 }
     }
   ],
   "experience": [
